@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Haven — Private Budgeting</title>
+<meta name="description" content="A private, offline-first personal finance app. Your data never leaves your device.">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fcfcfb" media="(prefers-color-scheme: light)">
+
+<!-- PWA -->
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Haven">
+<meta name="mobile-web-app-capable" content="yes">
+
+<!-- Never cache-bust with a remote CDN: Haven ships zero third-party
+     dependencies on purpose, so there is no supply-chain surface to patch. -->
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <div class="lock-screen"><p class="sub">Loading Haven…</p></div>
+</div>
+
+<script src="./js/crypto.js"></script>
+<script src="./js/db.js"></script>
+<script src="./js/charts.js"></script>
+<!-- Vendored (unmodified, license-checked) — see js/vendor/ for attribution.
+     Only used for QR-based device sync; everything else in Haven remains
+     hand-written vanilla JS with no third-party code. -->
+<script src="./js/vendor/qrcode-generator.js"></script>
+<script src="./js/vendor/jsQR.js"></script>
+<script src="./js/qrsync.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
